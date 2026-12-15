@@ -27,10 +27,12 @@ public class Murthal_Paratha {
 //	maximum time kise lagega ? jiski rank sabse jyada hai use sabse jyada time lagega...cuz use hi bol denge sare parathe tu bna
 	public static int min_time(int[] arr, int p) {
 //		r nikal lete hai...sorted array m maximum value last index pe milegi
+//		We identified the slowest cook using maximum rank r.
 		int r = arr[arr.length - 1];
 //		now formula
-		int hi = (r * (p * (p + 1))) / 2; //
-		int lo = 1;
+//		We calculated a guaranteed upper bound on the time required to prepare all parathas.
+		int hi = (r * (p * (p + 1))) / 2; //Maximum possible time.
+		int lo = 1; // Minimum possible time.
 //		ek ans defined kar lete hai jo 0 pe hoga
 		int ans =0;
 //		now aggressive cows jaisa binary search

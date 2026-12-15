@@ -26,6 +26,7 @@ public class Symmetric_Tree {
 //		    2 tree ka mirror image ka code and 1 tree self mirror hai ya nahi....in dono ka code same hoga cuz self mirror ko bhi yha 2 alag-alag tree m divide kar diya
 		    public boolean isMirror(TreeNode root1, TreeNode root2) { //isme 2 root pass karenge
 //		    	dono root1 and root2 ek sath null hai toh mtlb mirror hai
+//		    	Agar dono trees ke current nodes null hain, toh hum true return karenge.
 		    	if(root1==null && root2 == null) {
 		    		return true;
 		    	}

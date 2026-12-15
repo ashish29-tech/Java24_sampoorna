@@ -1,4 +1,4 @@
-Tree is a non-linear data structure in Java DSA.
+Tree is a non-linear data structure in Java DSA. 
 A Tree is a hierarchical data structure consisting of nodes connected by edges. It represents 
 data in a parent-child relationship.
 Why is a Tree non-linear?
@@ -9,6 +9,13 @@ Data follows a hierarchical structure.
 Traversal can follow different paths.
 
 Linear vs. Non-linear data structures
+A Linear Data Structure is a structure in which elements are arranged sequentially, one after another.
+Each element is connected to its previous and next element (except the first and last).
+Think of people standing in a queue. Everyone stands one after another.
+
+A Non-Linear Data Structure is a structure in which elements are not arranged sequentially.
+Instead, elements are organized in a hierarchical or interconnected manner.
+Think of a family tree: one parent can have multiple children.
 Linear:
 Array
 Linked List
@@ -18,7 +25,8 @@ Queue
 Non-linear:
 Tree
 Graph
-
+Heap
+Trie
 
 Types of Trees in Java DSA
 Binary Tree: Each node has at most two children.

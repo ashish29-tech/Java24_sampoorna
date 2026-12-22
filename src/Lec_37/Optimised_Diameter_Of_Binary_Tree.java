@@ -46,6 +46,15 @@ public class Optimised_Diameter_Of_Binary_Tree {
 	    }
 	    
 //	    sabse pehle class bnate hai
+//	    ek normal class hai jo 2 values store karegi.
+//	    Matlab ab recursion se humein sirf ek integer nahi, balki ek object milega
+//	    jisme height aur diameter dono honge.
+//	    Example:
+//	    	DiaPair dp = new DiaPair();
+	    
+//	    	Is object mein initially:
+//	    	dp.dt = 0
+//	    	dp.ht = -1
 	    class DiaPair{
 //	    	default value set kar di
 	    	int dt = 0;
@@ -54,11 +63,3 @@ public class Optimised_Diameter_Of_Binary_Tree {
 	    }
 	}
 }
-
-
-
-
-
-
-
-
